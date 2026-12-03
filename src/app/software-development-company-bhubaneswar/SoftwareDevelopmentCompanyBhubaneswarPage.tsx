@@ -562,7 +562,7 @@ export default function SoftwareDevelopmentCompanyBhubaneswarPage() {
                     <h3 className="text-xl font-display font-bold text-white mb-3">{cs.title}</h3>
                     <p className="text-sm text-white/60 leading-relaxed mb-6">{cs.desc}</p>
 
-                    <div className="grid grid-cols-2 gap-3 mb-6">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-6">
                       {cs.metrics.map((m, i) => (
                         <div key={i} className="p-3 rounded-xl bg-white/[0.03] border border-white/5 text-center">
                           <div className="text-lg font-extrabold font-display text-brand-orange">{m.value}</div>

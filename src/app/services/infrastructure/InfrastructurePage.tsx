@@ -77,7 +77,7 @@ const Infrastructure = () => {
                   <span className="text-xs px-2 py-1 rounded-full font-bold" style={{ background: 'rgba(16,185,129,0.15)', color: '#10b981' }}>● All Systems Go</span>
                 </div>
                 {/* Node grid */}
-                <div className="grid grid-cols-4 gap-3 mb-6">
+                <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">
                   {Array.from({ length: 12 }).map((_, i) => (
                     <motion.div key={i}
                       animate={{ opacity: [0.4, 1, 0.4], scale: [1, 1.05, 1] }}

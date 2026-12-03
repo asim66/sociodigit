@@ -200,7 +200,7 @@ export default function BlogPostArticle({ post, relatedPosts }: BlogPostArticleP
         <h2 
           key={idx} 
           id={id}
-          className="scroll-mt-32 text-2xl md:text-3xl lg:text-4xl font-display font-extrabold text-white mt-14 mb-6 pt-8 border-t border-white/10 flex items-center group"
+          className="scroll-mt-32 text-xl sm:text-2xl md:text-3xl lg:text-4xl font-display font-extrabold text-white mt-10 sm:mt-14 mb-4 sm:mb-6 pt-6 sm:pt-8 border-t border-white/10 flex items-center group break-words"
         >
           <span>{renderInline(text)}</span>
         </h2>
@@ -214,7 +214,7 @@ export default function BlogPostArticle({ post, relatedPosts }: BlogPostArticleP
       return (
         <h3 
           key={idx} 
-          className={`text-xl md:text-2xl font-display font-bold mt-8 mb-3 flex items-center gap-2 ${
+          className={`text-lg sm:text-xl md:text-2xl font-display font-bold mt-6 sm:mt-8 mb-3 flex items-start sm:items-center gap-2 break-words ${
             isFaq ? 'text-amber-300' : 'text-white/95'
           }`}
         >
@@ -292,7 +292,7 @@ export default function BlogPostArticle({ post, relatedPosts }: BlogPostArticleP
 
     // 7. Normal paragraph
     return (
-      <p key={idx} className="text-lg md:text-xl text-white/80 leading-relaxed font-normal">
+      <p key={idx} className="text-base sm:text-lg md:text-xl text-white/80 leading-relaxed font-normal break-words">
         {renderInline(block)}
       </p>
     );
@@ -306,7 +306,7 @@ export default function BlogPostArticle({ post, relatedPosts }: BlogPostArticleP
         style={{ width: `${scrollProgress}%` }}
       />
 
-      <article className="pt-28 pb-24 bg-space-blue text-white selection:bg-brand-orange selection:text-white min-h-screen">
+      <article className="pt-24 sm:pt-28 pb-16 sm:pb-24 bg-space-blue text-white selection:bg-brand-orange selection:text-white min-h-dvh overflow-x-clip">
         
         {/* ── HERO HEADER ── */}
         <section className="section-padding bg-gradient-to-b from-surface/60 to-transparent border-b border-white/5 relative overflow-hidden">
@@ -365,12 +365,12 @@ export default function BlogPostArticle({ post, relatedPosts }: BlogPostArticleP
             </div>
 
             {/* Main Title */}
-            <h1 className="text-4xl md:text-6xl font-display font-extrabold mb-8 leading-tight tracking-tight text-white">
+            <h1 className="text-[1.75rem] sm:text-4xl md:text-6xl font-display font-extrabold mb-6 sm:mb-8 leading-tight tracking-tight text-white break-words">
               {post.title}
             </h1>
 
             {/* Excerpt Subtitle */}
-            <p className="text-lg md:text-2xl text-white/70 leading-relaxed mb-8 max-w-4xl">
+            <p className="text-base sm:text-lg md:text-2xl text-white/70 leading-relaxed mb-6 sm:mb-8 max-w-4xl">
               {post.excerpt}
             </p>
 
@@ -398,13 +398,13 @@ export default function BlogPostArticle({ post, relatedPosts }: BlogPostArticleP
         {/* ── 2-COLUMN MAIN CONTENT & STICKY SIDEBAR ── */}
         <section className="section-padding">
           <div className="container-custom max-w-6xl mx-auto">
-            <div className="grid lg:grid-cols-12 gap-12 items-start">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
               
               {/* ── LEFT COLUMN: MAIN ARTICLE (8 cols) ── */}
-              <div className="lg:col-span-8 space-y-6">
+              <div className="lg:col-span-8 min-w-0 space-y-6">
                 
                 {/* Render Article Blocks */}
-                <div className="space-y-6">
+                <div className="space-y-6 min-w-0">
                   {post.content.map((block, idx) => {
                     // Inject mid-article Free SEO Audit CTA after the 4th H2 section
                     const isMidpoint = idx === Math.floor(post.content.length / 2);
@@ -412,7 +412,7 @@ export default function BlogPostArticle({ post, relatedPosts }: BlogPostArticleP
                       <React.Fragment key={idx}>
                         {renderBlock(block, idx)}
                         {isMidpoint && (
-                          <div className="my-12 p-8 rounded-3xl bg-gradient-to-r from-brand-orange/20 via-surface to-brand-orange/10 border border-brand-orange/40 text-center space-y-4 shadow-2xl">
+                          <div className="my-8 sm:my-12 p-5 sm:p-8 rounded-2xl sm:rounded-3xl bg-gradient-to-r from-brand-orange/20 via-surface to-brand-orange/10 border border-brand-orange/40 text-center space-y-4 shadow-2xl">
                             <div className="inline-flex items-center space-x-1.5 px-3 py-1 rounded-full bg-brand-orange/20 text-brand-orange text-xs font-bold uppercase tracking-wider">
                               <Sparkles size={14} />
                               <span>Free Instant Analysis</span>
@@ -449,7 +449,7 @@ export default function BlogPostArticle({ post, relatedPosts }: BlogPostArticleP
                 </div>
 
                 {/* Author Bio Box */}
-                <div className="mt-16 p-8 glass rounded-3xl border border-white/10 flex flex-col sm:flex-row items-start sm:items-center gap-6 shadow-xl">
+                <div className="mt-12 sm:mt-16 p-5 sm:p-8 glass rounded-2xl sm:rounded-3xl border border-white/10 flex flex-col sm:flex-row items-start sm:items-center gap-5 sm:gap-6 shadow-xl">
                   <div className="w-16 h-16 rounded-2xl bg-secondary/20 text-secondary border border-secondary/30 flex items-center justify-center font-bold text-2xl shrink-0">
                     {post.author.name.charAt(0)}
                   </div>
@@ -469,7 +469,7 @@ export default function BlogPostArticle({ post, relatedPosts }: BlogPostArticleP
               </div>
 
               {/* ── RIGHT COLUMN: STICKY SIDEBAR (4 cols) ── */}
-              <aside className="lg:col-span-4 space-y-8 sticky top-28">
+              <aside className="lg:col-span-4 min-w-0 space-y-6 sm:space-y-8 lg:sticky lg:top-28">
                 
                 {/* Table of Contents Widget */}
                 {headings.length > 0 && (
@@ -568,10 +568,10 @@ export default function BlogPostArticle({ post, relatedPosts }: BlogPostArticleP
             </div>
 
             {/* ── RELATED ARTICLES GRID ── */}
-            <div className="mt-28 pt-16 border-t border-white/10">
+            <div className="mt-16 sm:mt-28 pt-12 sm:pt-16 border-t border-white/10">
               <div className="flex flex-wrap items-center justify-between gap-4 mb-8">
                 <div>
-                  <h3 className="text-3xl font-display font-bold text-white">Related Insights</h3>
+                  <h3 className="text-2xl sm:text-3xl font-display font-bold text-white">Related Insights</h3>
                   <p className="text-sm text-white/60">More engineering and search strategies from the Sociodigit team.</p>
                 </div>
                 <Link href="/blog" className="text-xs font-bold text-secondary hover:underline flex items-center gap-1">
@@ -580,7 +580,7 @@ export default function BlogPostArticle({ post, relatedPosts }: BlogPostArticleP
                 </Link>
               </div>
 
-              <div className="grid md:grid-cols-3 gap-6">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6">
                 {relatedPosts.map((rel) => (
                   <Link
                     key={rel.slug}

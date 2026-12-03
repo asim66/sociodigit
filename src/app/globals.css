@@ -263,19 +263,19 @@
     Z Flip / Split-screen: <= 360px,
     Dual-screen unfolded hinge awareness)
    ============================================ */
-@media (max-width: 360px) {
+@media (max-width: 380px) {
   .container-custom {
     padding-left: 0.875rem;
     padding-right: 0.875rem;
   }
 
   h2 {
-    font-size: clamp(1.375rem, 6.5vw, 1.875rem);
+    font-size: clamp(1.375rem, 6.2vw, 1.875rem);
     line-height: 1.2;
   }
 
   h3 {
-    font-size: clamp(1.125rem, 5.2vw, 1.5rem);
+    font-size: clamp(1.125rem, 5vw, 1.5rem);
   }
 
   pre, code {

@@ -206,7 +206,7 @@ const DigitalMarketingPage = () => {
               </div>
 
               {/* Quick Stat Badges */}
-              <div className="grid grid-cols-3 gap-6 mt-14 pt-8 border-t border-white/10">
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 mt-10 sm:mt-14 pt-6 sm:pt-8 border-t border-white/10">
                 {[{ val: '4.8x', label: 'AI Citation Lift' }, { val: '350%', label: 'Avg ROI' }, { val: '#1', label: 'AEO Placement' }].map(s => (
                   <div key={s.label}>
                     <div className="text-3xl font-display font-bold" style={{ color: '#f97316' }}>{s.val}</div>

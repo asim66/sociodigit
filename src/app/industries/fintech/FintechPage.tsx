@@ -144,7 +144,7 @@ const Fintech = () => {
               Engineered a distributed microservices platform processing 2M+ active queries with 65% latency reduction and 99.99% uptime for an enterprise financial services client.
             </p>
           </div>
-          <Link href="/case-studies" className="btn-primary whitespace-nowrap bg-emerald-500 hover:bg-emerald-400 text-neutral-950 font-bold shrink-0">
+          <Link href="/case-studies" className="btn-primary sm:whitespace-nowrap text-center bg-emerald-500 hover:bg-emerald-400 text-neutral-950 font-bold shrink-0">
             Read Case Study
           </Link>
         </div>

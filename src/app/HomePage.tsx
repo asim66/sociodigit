@@ -362,7 +362,7 @@ const Home = () => {
         <div className="container-custom">
           <div className="grid lg:grid-cols-2 gap-20 items-center">
             <div className="order-2 lg:order-1 space-y-4">
-              <div className="grid grid-cols-2 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
                 <div className="glass-card p-6 border border-white/5 bg-white/[0.01] hover:bg-white/[0.02] cursor-default transition-all duration-300">
                   <span className="text-[10px] uppercase tracking-wider text-brand-orange font-bold font-mono">Performance Core</span>
                   <div className="text-3xl font-bold font-display text-white mt-2">&lt; 100ms</div>

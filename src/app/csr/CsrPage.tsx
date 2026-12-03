@@ -129,7 +129,7 @@ const CSR = () => {
                 </li>
               </ul>
             </div>
-            <div className="grid grid-cols-2 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
                <div className="bg-white/5 border border-white/10 rounded-3xl p-6 md:p-8 backdrop-blur-md">
                  <div className="text-4xl font-black text-emerald-400 mb-2 font-display">50+</div>
                  <div className="text-sm font-bold text-stone-400 uppercase tracking-widest">Repositories</div>

@@ -275,7 +275,7 @@ const BionicOperationsHub = () => {
                 </div>
               </div>
 
-              <div className="grid grid-cols-2 gap-4 mb-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 mb-6">
                 <div className="bg-white/[0.01] rounded-xl p-3 border border-white/5">
                   <span className="text-[9px] uppercase tracking-wider text-white/40 block font-bold">API Latency</span>
                   <span className="text-2xl font-bold font-display tracking-tight text-white flex items-baseline">

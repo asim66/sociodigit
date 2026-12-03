@@ -47,7 +47,7 @@ const Careers = () => {
               <p className="text-lg text-primary/60 mb-12 leading-relaxed">
                 At Sociodigit, we've built a culture where technical excellence is celebrated and personal growth is prioritized. We're a remote-first team that values autonomy, transparency, and high-impact work.
               </p>
-              <div className="grid grid-cols-2 gap-8">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8">
                 {perks.map((perk, i) => (
                   <div key={i}>
                     <div className="w-12 h-12 bg-secondary/10 text-secondary rounded-xl flex items-center justify-center mb-4">

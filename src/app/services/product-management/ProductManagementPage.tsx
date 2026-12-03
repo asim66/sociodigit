@@ -244,7 +244,7 @@ const ProductManagementPage = () => {
               </div>
 
               {/* Core Proof Stats */}
-              <div className="grid grid-cols-3 gap-6 pt-8 border-t border-white/10">
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 pt-6 sm:pt-8 border-t border-white/10">
                 <div>
                   <div className="text-3xl lg:text-4xl font-display font-black text-brand-orange">40%</div>
                   <div className="text-xs uppercase tracking-wider font-semibold text-white/70 mt-1">Faster Time-to-Market</div>
@@ -595,7 +595,7 @@ const ProductManagementPage = () => {
                           {riceImpact === 3 ? "3x Massive" : riceImpact === 2 ? "2x High" : "1x Medium"}
                         </span>
                       </div>
-                      <div className="grid grid-cols-3 gap-2">
+                      <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
                         {[
                           { val: 1, label: "1x Minimal" },
                           { val: 2, label: "2x High" },

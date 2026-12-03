@@ -112,7 +112,7 @@ const ProductDesign = () => {
                       <div className="w-56 h-3 rounded-full" style={{ background: 'rgba(255,255,255,0.06)' }} />
                     </div>
                     {/* Mock cards */}
-                    <div className="grid grid-cols-3 gap-2">
+                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
                       {[['#a855f7', '#7c3aed'], ['#7c3aed', '#a855f7'], ['#c084fc', '#a855f7']].map(([c1, c2], i) => (
                         <motion.div key={i} animate={{ y: [0, -4, 0] }} transition={{ duration: 3, repeat: Infinity, delay: i * 0.8 }}
                           className="rounded-xl p-3 border" style={{ background: `linear-gradient(135deg, ${c1}15, ${c2}08)`, borderColor: `${c1}25` }}>

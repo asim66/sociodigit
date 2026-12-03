@@ -253,7 +253,7 @@ const Services = () => {
                         {service.desc}
                       </p>
                       
-                      <div className="grid grid-cols-2 gap-6 mb-12">
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 mb-12">
                         {service.benefits.map((benefit) => (
                           <div key={benefit} className="flex items-center space-x-3 group">
                             <div className="w-6 h-6 rounded-full bg-brand-orange/10 flex items-center justify-center group-hover:bg-brand-orange transition-colors">

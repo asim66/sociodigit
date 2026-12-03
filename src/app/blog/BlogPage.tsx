@@ -21,10 +21,10 @@ const Blog = () => {
       <section className="section-padding bg-surface/50">
         <div className="container-custom">
           <div className="max-w-4xl">
-            <h1 className="text-6xl lg:text-8xl font-display font-bold mb-8">
+            <h1 className="text-3xl sm:text-5xl lg:text-8xl font-display font-bold mb-6 sm:mb-8">
               Our <span className="gradient-text">Insights</span>.
             </h1>
-            <p className="text-2xl text-primary/60 leading-relaxed">
+            <p className="text-lg sm:text-2xl text-primary/60 leading-relaxed">
               Expert perspectives on software engineering, cloud architecture, and digital growth strategies.
             </p>
           </div>
@@ -35,12 +35,12 @@ const Blog = () => {
       <section className="section-padding">
         <div className="container-custom">
           {/* Filters */}
-          <div className="flex flex-wrap items-center gap-4 mb-16">
+          <div className="flex flex-wrap items-center gap-2.5 sm:gap-4 mb-10 sm:mb-16">
             {categories.map((cat) => (
               <button
                 key={cat}
                 onClick={() => setActiveCategory(cat)}
-                className={`px-6 py-3 rounded-full font-bold transition-all duration-300 ${activeCategory === cat ? 'bg-secondary text-white shadow-lg shadow-secondary/25' : 'bg-surface text-primary/60 hover:bg-primary/5'}`}
+                className={`px-4 py-2 sm:px-6 sm:py-3 text-xs sm:text-sm rounded-full font-bold transition-all duration-300 ${activeCategory === cat ? 'bg-secondary text-white shadow-lg shadow-secondary/25' : 'bg-surface text-primary/60 hover:bg-primary/5'}`}
               >
                 {cat}
               </button>
@@ -48,7 +48,7 @@ const Blog = () => {
           </div>
 
           {/* Grid */}
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-12">
             {filteredPosts.map((post, i) => (
               <motion.article
                 key={post.slug}
@@ -72,7 +72,7 @@ const Blog = () => {
                       {post.category}
                     </div>
                   </div>
-                  <div className="flex items-center space-x-4 text-sm text-primary/40 font-bold mb-4">
+                  <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs sm:text-sm text-primary/40 font-bold mb-4">
                     <div className="flex items-center">
                       <Calendar size={14} className="mr-2 text-secondary" />
                       {post.date}
@@ -98,22 +98,22 @@ const Blog = () => {
           </div>
 
           {/* Newsletter */}
-          <div className="mt-32 glass p-12 lg:p-20 rounded-[3rem] relative overflow-hidden">
+          <div className="mt-16 sm:mt-32 glass p-6 sm:p-12 lg:p-20 rounded-3xl sm:rounded-[3rem] relative overflow-hidden">
             <div className="absolute top-0 right-0 w-1/2 h-full bg-secondary/5 -skew-x-12 translate-x-1/4" />
-            <div className="grid lg:grid-cols-2 gap-12 items-center relative z-10">
-              <div>
-                <h2 className="text-4xl lg:text-5xl font-display font-bold mb-6">Stay Ahead of the Curve</h2>
-                <p className="text-lg text-primary/60">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center relative z-10">
+              <div className="min-w-0">
+                <h2 className="text-2xl sm:text-4xl lg:text-5xl font-display font-bold mb-4 sm:mb-6">Stay Ahead of the Curve</h2>
+                <p className="text-base sm:text-lg text-primary/60">
                   Get the latest tech insights, engineering guides, and growth strategies delivered to your inbox every week.
                 </p>
               </div>
-              <form className="flex flex-col sm:flex-row gap-4" onSubmit={(e) => e.preventDefault()}>
+              <form className="flex flex-col sm:flex-row gap-3 sm:gap-4 min-w-0" onSubmit={(e) => e.preventDefault()}>
                 <input 
                   type="email" 
                   placeholder="Enter your email"
-                  className="flex-grow px-8 py-4 rounded-2xl bg-white border border-primary/10 focus:border-secondary outline-none transition-all"
+                  className="flex-grow min-w-0 w-full px-5 sm:px-8 py-3.5 sm:py-4 rounded-2xl bg-white border border-primary/10 focus:border-secondary outline-none transition-all text-slate-900"
                 />
-                <button className="btn-primary whitespace-nowrap">
+                <button className="btn-primary sm:whitespace-nowrap w-full sm:w-auto">
                   Subscribe Now
                 </button>
               </form>

@@ -145,7 +145,7 @@ const Ecommerce = () => {
               Designed an automated Playwright testing framework covering 300+ end-to-end cart scenarios for a high-volume retailer, reducing regression test cycles from 18 hours to 8 minutes with 75% fewer production bugs.
             </p>
           </div>
-          <Link href="/case-studies" className="btn-primary whitespace-nowrap bg-orange-600 hover:bg-orange-700 text-white font-bold shrink-0">
+          <Link href="/case-studies" className="btn-primary sm:whitespace-nowrap text-center bg-orange-600 hover:bg-orange-700 text-white font-bold shrink-0">
             Read Case Study
           </Link>
         </div>

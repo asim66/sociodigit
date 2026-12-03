@@ -168,7 +168,7 @@ const Saas = () => {
               Architected a distributed microservices platform using Next.js, Go, and PostgreSQL on AWS EKS—handling 2M+ transaction queries with 65% latency reduction and 99.99% uptime.
             </p>
           </div>
-          <Link href="/case-studies" className="btn-primary whitespace-nowrap bg-cyan-400 hover:bg-cyan-300 text-space-blue font-bold shrink-0">
+          <Link href="/case-studies" className="btn-primary sm:whitespace-nowrap text-center bg-cyan-400 hover:bg-cyan-300 text-space-blue font-bold shrink-0">
             Read Case Study
           </Link>
         </div>

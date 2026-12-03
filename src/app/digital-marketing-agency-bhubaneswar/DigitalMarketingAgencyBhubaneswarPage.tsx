@@ -259,7 +259,7 @@ export default function DigitalMarketingAgencyBhubaneswarPage() {
                   </div>
                 </div>
 
-                <div className="grid grid-cols-2 gap-4">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
                   <div className="p-4 rounded-xl bg-brand-orange/10 border border-brand-orange/20 text-center">
                     <div className="text-2xl font-bold font-display text-brand-orange">100%</div>
                     <div className="text-xs text-white/70">Fake Ads Blocked</div>

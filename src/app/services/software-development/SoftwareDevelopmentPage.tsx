@@ -320,7 +320,7 @@ export default function SoftwareDevelopmentPage() {
                     className="space-y-4"
                   >
                     {/* Revenue & Growth Strip */}
-                    <div className="grid grid-cols-2 gap-3">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                       <div className="p-4 rounded-xl bg-white/[0.03] border border-white/5">
                         <div className="text-xs text-white/50 mb-1 flex items-center justify-between">
                           <span>Monthly Recurring Revenue</span>
@@ -388,7 +388,7 @@ export default function SoftwareDevelopmentPage() {
                     transition={{ duration: 0.3 }}
                     className="space-y-4"
                   >
-                    <div className="grid grid-cols-2 gap-3">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                       <div className="p-4 rounded-xl bg-white/[0.03] border border-white/5">
                         <div className="text-xs text-white/50 mb-1">P99 Edge Latency</div>
                         <div className="text-2xl font-display font-black text-cyan-400">28ms</div>
@@ -599,7 +599,7 @@ export async function POST(req: NextRequest) {
                 </div>
 
                 {/* Top Metrics Cards */}
-                <div className="grid grid-cols-2 gap-3 mb-5">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-5">
                   <div className="p-4 rounded-xl bg-white/[0.03] border border-white/5">
                     <div className="text-xs text-white/50 mb-1">{curProduct.preview.kpi1.label}</div>
                     <div className="text-2xl font-display font-bold text-white">{curProduct.preview.kpi1.val}</div>

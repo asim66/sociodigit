@@ -258,7 +258,7 @@ export default function CaseStudiesPage() {
 
                 {/* Right Metrics Grid (5 cols) */}
                 <div className="lg:col-span-5 flex flex-col justify-between h-full space-y-6">
-                  <div className="grid grid-cols-2 gap-4">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
                     {c.metrics.map((m) => (
                       <div key={m.label} className="p-5 rounded-2xl bg-white/[0.03] border border-white/10 text-center flex flex-col justify-center">
                         <div className="text-3xl md:text-4xl font-display font-extrabold text-brand-orange mb-1">

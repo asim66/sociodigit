@@ -530,7 +530,8 @@ const SeoAgencyBhubaneswarPage = () => {
             <p className="text-base md:text-lg text-white/60">An honest comparison of what is actually included in your SEO investment.</p>
           </div>
 
-          <div className="glass rounded-[2rem] border border-white/10 overflow-hidden max-w-4xl mx-auto">
+          <div className="glass rounded-2xl sm:rounded-[2rem] border border-white/10 overflow-x-auto max-w-4xl mx-auto">
+            <div className="min-w-[540px]">
             <div className="grid grid-cols-4 border-b border-white/10">
               <div className="p-5 col-span-1 text-xs font-bold uppercase tracking-widest text-white/40">Feature</div>
               <div className="p-5 text-center border-l border-white/10">
@@ -569,6 +570,7 @@ const SeoAgencyBhubaneswarPage = () => {
               </div>
               <div className="p-5 border-l border-white/5" />
               <div className="p-5 border-l border-white/5" />
+            </div>
             </div>
           </div>
         </div>

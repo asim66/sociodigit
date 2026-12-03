@@ -133,7 +133,7 @@ const Enterprises = () => {
               Standardized cloud infrastructure with Terraform across Google Cloud and Kubernetes, reducing monthly cloud infrastructure costs by 60% with zero deployment downtime.
             </p>
           </div>
-          <Link href="/case-studies" className="btn-primary whitespace-nowrap bg-blue-500 hover:bg-blue-400 text-slate-950 font-bold shrink-0">
+          <Link href="/case-studies" className="btn-primary sm:whitespace-nowrap text-center bg-blue-500 hover:bg-blue-400 text-slate-950 font-bold shrink-0">
             View Case Study
           </Link>
         </div>
